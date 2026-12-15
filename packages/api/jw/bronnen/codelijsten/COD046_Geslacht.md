@@ -2,7 +2,7 @@
 
 ## Definitie
 
-De sekse van een persoon, zoals bij geboorte formeel vastgesteld of nadien formeel gewijzigd.
+Unieke aanduiding van de sexe van een persoon.
 
 ---
 
