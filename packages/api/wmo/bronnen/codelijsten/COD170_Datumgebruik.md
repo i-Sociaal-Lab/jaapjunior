@@ -18,7 +18,7 @@ Codering om aan te geven welk deel van een geboortedatum onbekend is.
 | Status | Productie |
 | Auteur | Zorginstituut Nederland |
 | Bron | https://informatiemodel.istandaarden.nl/informatiemodel/iwmo/3.2/codelijsten/cod170/ |
-| AI-agent | Jw-agent |
+| AI-agent | Wmo-agent |
 
 ---
 
