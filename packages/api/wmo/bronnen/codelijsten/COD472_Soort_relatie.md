@@ -24,7 +24,7 @@ De soort relatie die een persoon ten opzichte van de cliënt heeft.
 
 ## Gebruikt in berichten
 
-- WM<O301
+- WMO301
 - WMO302
 
 ---
