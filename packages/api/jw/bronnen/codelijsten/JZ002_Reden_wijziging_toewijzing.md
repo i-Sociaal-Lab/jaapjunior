@@ -31,7 +31,7 @@ De reden waarom een toewijzing wordt gewijzigd.
 
 ## Beschrijving
 
-Deze tabel toont de mogelijke redenen voor beëindiging van een jeugdhulptraject, inclusief aanleiding (reden wijziging toewijzing en initiatief aanbieder).
+Deze tabel toont de mogelijke redenen voor wijziging van een jeugdhulptraject, inclusief aanleiding (reden wijziging toewijzing en initiatief aanbieder).
 
 ## Toelichting
 In Release 3.1 (april 2022) is er gekozen voor een eenduidige werkwijze voor het corrigeren van invoerfouten.
