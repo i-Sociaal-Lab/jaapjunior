@@ -8,7 +8,7 @@ Als een nieuwe of gewijzigde toewijzing wordt gestuurd op initiatief van de geme
 
 Voorbeeld:
 
-Na een verzoek om toewijzing wordt als gevolg daarvan een ToegewezenProduct gestuurd, deze bevat dan ReferentieAanbieder. Na verloop van tijd stuurt de gemeenten op haar initiatief een gewijzigde ToegewezenProduct, bijvoorbeeld met een Einddatum ingevuld. Deze gewijzigde toewijzing heeft dan geen ReferentieAanbieder omdat het geen direct gevolg van een verzoek is.
+Na een verzoek om toewijzing wordt als gevolg daarvan een ToegewezenProduct gestuurd, deze bevat dan ReferentieAanbieder. Na verloop van tijd stuurt de gemeente op haar initiatief een gewijzigde ToegewezenProduct, bijvoorbeeld met een Einddatum ingevuld. Deze gewijzigde toewijzing heeft dan geen ReferentieAanbieder omdat het geen direct gevolg van een verzoek is.
 
 Bij een verzoek om toewijzing heeft ieder gevraagd product een apart ReferentieAanbieder. Bij de ToegewezenProducten die als direct gevolg van deze aanvraag worden gestuurd krijgt elk ToegewezenProduct de ReferentieAanbieder uit het overeenkomstige gevraagde product.
 
