@@ -47,7 +47,7 @@ De sekse van een persoon, zoals bij geboorte formeel vastgesteld of nadien forme
 
 ## Toelichting
 
-Deze codelijst wordt gebruikt om het geslacht van een cliënt eenduidig vast te leggen in berichtenverkeer binnen de Jeugdwet (iJw).
+Deze codelijst wordt gebruikt om het geslacht van een cliënt eenduidig vast te leggen in berichtenverkeer binnen de Wmo.
 
 De waarden zijn strikt gestandaardiseerd en mogen uitsluitend volgens bovenstaande codering worden gebruikt.
 
