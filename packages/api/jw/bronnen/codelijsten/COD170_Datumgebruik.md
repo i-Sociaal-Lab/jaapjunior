@@ -2,7 +2,7 @@
 
 ## Definitie
 
-Codering om aan te geven welk deel van een geboortedatum onbekend is.
+Codering om aan te geven welk deel van een datum onbekend is.
 
 ---
 
