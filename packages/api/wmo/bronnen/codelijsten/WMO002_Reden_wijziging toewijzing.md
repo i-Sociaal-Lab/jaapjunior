@@ -10,7 +10,7 @@ De reden waarom een toewijzing wordt gewijzigd.
 
 | Eigenschap   | Waarde                                                                                |
 | ------------ | ------------------------------------------------------------------------------------- |
-| ID           | WM002                                                                                 |
+| ID           | WMO002                                                                                |
 | Naam         | Reden wijziging toewijzing                                                            | 
 | Status       | Productie                                                                             |
 | Element      | LDT_RedenWijziging                                                                    |
@@ -31,7 +31,7 @@ De reden waarom een toewijzing wordt gewijzigd.
 
 ## Beschrijving
 
-Deze tabel toont de mogelijke redenen voor beëindiging van een jeugdhulptraject, inclusief aanleiding (reden wijziging toewijzing en initiatief aanbieder).
+Deze tabel toont de mogelijke redenen voor wijziging van de Wmo-ondersteuning.
 ---
 
 ## Codes
