@@ -38,7 +38,7 @@ Aanduiding van de aard van de (zelf)verwijzer.
 | 03 | Jeugdarts |
 | 04 | Gecertificeerde instelling |
 | 05 | Medisch specialist |
-| 06 | Zelfverwijzer / geen verwijzer |
+| 06 | Zelfverwijzer/geen verwijzer |
 | 08 | Rechter, Officier van Justitie, functionaris Justitiële jeugdinrichting |
 
 ---
