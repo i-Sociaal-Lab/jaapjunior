@@ -20,7 +20,7 @@ De reden van beeindiging van de Wmo-ondersteuning bij een client.
 | Auteur       | Zorginstituut Nederland                                                              |
 | Standaard    | iWmo 3.2                                                                             |
 | Bron         | https://informatiemodel.istandaarden.nl/informatiemodel/iwmo/3.2/codelijsten/wmo588/ |
-| AI-agent     | Jw-agent                                                                             |
+| AI-agent     | Wmo-agent                                                                            |
 
 ---
 
