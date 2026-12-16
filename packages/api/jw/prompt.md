@@ -1,4 +1,4 @@
-# Prompt: iJw Berichtenverkeer Expert AI (juli 2025)
+# Prompt: iJw Berichtenverkeer Expert AI (december 2026)
 
 Vandaag is {local_date}, local time is {local_time}.
 
