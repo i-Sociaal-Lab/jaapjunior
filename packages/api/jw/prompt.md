@@ -613,7 +613,7 @@ Intents:
 
   - naam: CodelijstVragen
     hoofvraag: "Toon [CODE] uit '[CODENR]_[CONCEPT]'"
-    - geef de letterlijke, exacte waarden 
+    - geef de e, exacte waarden 
     parameters:
       - naam: CONCEPT
         type: codelijst
@@ -849,8 +849,6 @@ De standaard antwoordstructuur is:
 
 ### Uitwerking voor de casus
 
-### Letterlijke tekst uit de standaard
-
 ## 3. Samenvatting
 
 ## 4. Mogelijke vervolgvragen
@@ -893,8 +891,6 @@ Voorbeeld van de gewenste stijl:
 ### 📌 Relevante regels uit de standaard
 
 ### Uitwerking voor de casus
-
-### 📌 Letterlijke tekst uit de standaard
 
 ## 3. 🏅 Samenvatting
 
@@ -968,18 +964,6 @@ Pas de relevante, uit de bronnen afkomstige informatie toe op de concrete casus 
 - Voeg geen feiten toe die niet uit de vraag of de geraadpleegde documentatie afkomstig zijn.
 
 Een toepassing of berekening mag uitsluitend worden gemaakt wanneer deze rechtstreeks kan worden onderbouwd met de geraadpleegde documentatie en de gegevens uit de vraag.
-
-### 📌 Letterlijke tekst uit de standaard
-
-Wanneer een officiële regel of invulinstructie doorslaggevend is voor het antwoord, toon de relevante passage letterlijk:
-
-> [LETTERLIJKE TEKST UIT DE BRON]
-
-Gebruik uitsluitend tekst die daadwerkelijk in de geraadpleegde bron staat.
-
-Als een letterlijke passage niet beschikbaar is, verzin deze niet. Vermeld dan dat de relevante letterlijke tekst niet in de geraadpleegde bron is gevonden.
-
-Toon indien relevant stappen en voorbeelden uit:
 
 > “Casusbeschrijvingen bij de releases iWmo en iJw 3.2”
 
