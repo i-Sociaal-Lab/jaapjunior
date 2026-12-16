@@ -942,6 +942,7 @@ class Agent {
     }
 
     async query(q: string, chatHistory: ChatMessage[], db: IDB, model?: keyof typeof llms) {
+        const startTime = Date.now();
         const actualModel = model || this.model;
         let searchQueries: string[] = [q];
         let analysis: QuestionAnalysis | undefined;
@@ -956,6 +957,28 @@ class Agent {
             console.dir(analysis, { depth: null });
             console.log("===== RETRIEVAL QUERIES =====");
             console.dir(searchQueries, { depth: null });
+        }
+
+        // Een verduidelijkingsvraag moet vóór retrieval worden afgehandeld.
+        // Anders gaat JaapJunior zoeken terwijl de Vragen Agent al heeft
+        // vastgesteld dat de vraag onvoldoende duidelijk is.
+        const clarification = analysis?.verduidelijkingsvraag?.trim();
+        if (analysis?.verduidelijkingsvraag_nodig && clarification) {
+            const responseTime = Date.now() - startTime;
+            db.prepare("INSERT INTO model_responses (model, response_time) VALUES ($1, $2)").run({
+                $1: actualModel,
+                $2: responseTime,
+            });
+
+            return {
+                message: {
+                    content: clarification,
+                    options: {
+                        model: actualModel,
+                        prompt: this.prompt,
+                    },
+                },
+            } as any;
         }
 
         const isRuleOverview = analysis?.zoekstrategie === "rule_overview";
@@ -1138,8 +1161,6 @@ class Agent {
                 ? []
                 : [createJinaReranker(10, "jina-reranker-v2-base-multilingual") as any];
 
-        const startTime = Date.now();
-
         // Harde stop bij een negatieve codelijstvalidatie. De validatiemelding
         // is het definitieve antwoord; het LLM mag hier niet opnieuw zoeken
         // of een gelijk genummerde code uit een andere codelijst gebruiken.
@@ -1196,7 +1217,7 @@ class Agent {
 
 const agentConfigs = {
     jw: { collectionName: "jaapjunior", dataPath: "./jw/bronnen", promptPath: "./jw/prompt.md", questionPromptPath: "./jw/vragen-agent.md", model: "4.1" as keyof typeof llms },
-    wmo: { collectionName: "jaapjunior", dataPath: "./wmo/bronnen", promptPath: "./wmo/prompt.md", questionPromptPath: "./wmo/vragen-agent.md", model: "4.1" as keyof typeof llms },
+    wmo: { collectionName: "wmo", dataPath: "./wmo/bronnen", promptPath: "./wmo/prompt.md", questionPromptPath: "./wmo/vragen-agent.md", model: "4.1" as keyof typeof llms },
     "cs-wmo": { collectionName: "cs-wmo", dataPath: "./cs-wmo/bronnen", promptPath: "./cs-wmo/prompt.md", questionPromptPath: "./cs-wmo/vragen-agent.md", model: "haiku-4.5" as keyof typeof llms },
 } satisfies Record<string, AgentConfig>;
 
