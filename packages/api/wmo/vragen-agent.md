@@ -59,10 +59,10 @@ Gebruik waar relevant:
 
 Herken expliciet vragen waarin de gebruiker vraagt om de volledige inhoud van een codelijst, bijvoorbeeld:
 - "toon alle stopredenen"
-- "toon alle codes van JZ588"
+- "toon alle codes van WJ756"
 - "geef alle reden beëindiging codes"
-- "welke codes staan in JZ588?"
-- "toon de volledige codelijst JZ588"
+- "welke codes staan in WJ756?"
+- "toon de volledige codelijst WJ756"
 - "geef alle waarden van deze codelijst"
 
 Bij dit type vraag:
@@ -78,7 +78,7 @@ Bij dit type vraag:
 
 Herken vragen waarbij de gebruiker de betekenis, naam of omschrijving van één concrete code vraagt, bijvoorbeeld:
 - "Welke gemeente heeft code 1952?"
-- "Wat betekent code 13 in JZ588?"
+- "Wat betekent code 2 in WMO757?"
 - "Welke omschrijving hoort bij code 14?"
 
 Regels:
