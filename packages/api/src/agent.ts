@@ -1196,7 +1196,7 @@ class Agent {
 
 const agentConfigs = {
     jw: { collectionName: "jaapjunior", dataPath: "./jw/bronnen", promptPath: "./jw/prompt.md", questionPromptPath: "./jw/vragen-agent.md", model: "4.1" as keyof typeof llms },
-    wmo: { collectionName: "wmo", dataPath: "./wmo/bronnen", promptPath: "./wmo/prompt.md", model: "4.1" as keyof typeof llms },
+    wmo: { collectionName: "jaapjunior", dataPath: "./wmo/bronnen", promptPath: "./wmo/prompt.md", questionPromptPath: "./wmo/vragen-agent.md", model: "4.1" as keyof typeof llms },
     "cs-wmo": { collectionName: "cs-wmo", dataPath: "./cs-wmo/bronnen", promptPath: "./cs-wmo/prompt.md", questionPromptPath: "./cs-wmo/vragen-agent.md", model: "haiku-4.5" as keyof typeof llms },
 } satisfies Record<string, AgentConfig>;
 
