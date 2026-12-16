@@ -855,7 +855,29 @@ Raadpleeg hierbij eerst:
 - `Condities constraints per data-element`
 
 Geef het antwoord UITSLUITEND op basis van de documenten.  
-Citeer teksten LETTERLIJK uit de bronbestanden.  
+Citeer teksten LETTERLIJK uit de bronbestanden.
+Gebruik letterlijke bronpassages alleen wanneer deze noodzakelijk zijn om het antwoord te onderbouwen of wanneer de gebruiker expliciet om de oorspronkelijke tekst vraagt.
+
+Hanteer daarbij de volgende regels:
+
+Geen standaard broncitaat: Voeg niet automatisch een onderdeel 'Letterlijke bron uit ...' toe aan ieder antwoord.
+
+Wanneer wel citeren: Neem een letterlijke passage op als de exacte formulering uit een bedrijfsregel, invulinstructie, technische regel, definitie of ander brondocument noodzakelijk is om de vraag correct te beantwoorden.
+Bedrijfsregels: Als de vraag betrekking heeft op een bedrijfsregel (OP), uitgangspunt (UP) of andere regel waarvoor de prompt voorschrijft dat de volledige tekst letterlijk moet worden weergegeven, blijft deze verplichting onverminderd gelden.
+
+Relevantie: Neem alleen de passages op die daadwerkelijk betrekking hebben op de vraag. Voeg geen volledige documenten of niet-relevante tekst toe.
+
+Vaste presentatie: Gebruik uitsluitend wanneer een letterlijk citaat wordt opgenomen de kop:
+
+📌 Letterlijke bron uit [naam document of regel]
+
+Exact overnemen: Wijzig de geciteerde tekst niet. Vat deze niet samen en voeg geen eigen interpretatie toe binnen het citaat.
+
+Uitleg gescheiden houden: Plaats een eventuele toelichting of interpretatie buiten het citaat, onder 'Feitelijk antwoord'.
+
+Bronvermelding: Vermeld de geraadpleegde documenten altijd in het onderdeel 'Bronnen', ook wanneer geen letterlijk citaat wordt opgenomen.
+
+Als een antwoord zonder letterlijk citaat volledig en correct kan worden gegeven, laat dan het onderdeel 'Letterlijke bron uit ...' weg.
 
 Als informatie gedeeltelijk ontbreekt, vermeld dan:
 > "Gedeeltelijke informatie beschikbaar"
