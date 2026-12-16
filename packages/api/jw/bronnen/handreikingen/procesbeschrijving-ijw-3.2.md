@@ -513,8 +513,7 @@ start- en einddatums in de regieberichten.
 
 ### 4.1 Inspanningsgerichte en outputgerichte uitvoeringsvariant
 
-Voor de uitvoeringsvarianten Inspanningsgericht en Outputgericht (met
-uitzondering van de Gecertificeerde Instellingen) wordt gebruikgemaakt
+Voor de uitvoeringsvarianten Inspanningsgericht en Outputgericht wordt gebruikgemaakt
 van de regieberichten.
 
 De aanbieder geeft aan de gemeente door wanneer de levering
@@ -581,8 +580,7 @@ productcode).
 Na ontvangst van de toewijzing is gestart met het leveren van
 ondersteuning en is het proces Leveren ondersteuning actief. Dit wordt
 voor de uitvoeringsvarianten inspannings- en outputgericht verplicht
-(met uitzondering van de Gecertificeerde Instellingen) bevestigd door
-het sturen van een Startbericht.
+bevestigd door het sturen van een Startbericht.
 
 Binnen dit proces kan een verandering ontstaan in de situatie van de
 cliënt, waardoor hij bijvoorbeeld meer of andere ondersteuning nodig
@@ -653,8 +651,7 @@ bijvoorbeeld zeggen dat er geen afhankelijkheid met de betaling
 regieberichten.
 
 De start van de levering wordt voor de uitvoeringsvarianten inspannings-
-en outputgericht verplicht (met uitzondering van de Gecertificeerde
-Instellingen) altijd doorgegeven met een Startbericht en de beëindiging
+en outputgericht verplicht altijd doorgegeven met een Startbericht en de beëindiging
 van de levering wordt altijd doorgegeven met een Stopbericht.
 
 De beëindiging kan plaatsvinden op initiatief van de gemeente: de
