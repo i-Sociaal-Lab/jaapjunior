@@ -7,7 +7,7 @@ domains:
 releases:
   - "iWmo 3.1"
   - "iJw 3.1"
-publication_date: "2022-01-10"
+publication_date: "10-01-2022"
 document_version: "1.0"
 source: "Handreiking-trajectfinanciering-in-iWmo-3.1-en-iJw-3.1.pdf"
 source_organisation: "Zorginstituut Nederland"
