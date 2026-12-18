@@ -200,7 +200,7 @@ Regels:
 Herken vragen waarin de gebruiker vraagt naar een verband of toegestane combinatie tussen twee of meer onderdelen, bijvoorbeeld:
 
 - "Welke code beëindiging hoort bij welke code reden wijziging?"
-- "Welke retourcodes horen bij JW305?"
+- "Welke retourcodes horen bij WMO305?"
 - "Welke eenheden zijn toegestaan bij dit gegevenselement?"
 - "Welke codelijsten zijn aan dit bericht gekoppeld?"
 - "Wat is de relatie tussen deze bedrijfsregel en het gegevenselement?"

@@ -84,7 +84,7 @@ Gebruik onderstaande synoniemenlijst om woorden met dezelfde betekenis als equiv
 - "stop" = "einde", "beëindiging", "beeindiging", "afsluiting", "slot"
 - "stop Wmo-ondersteuning" = "regiebericht", "stop levering", "stop ondersteuning", "stopbericht", "uit zorg"
 - "de WMO-codelijst voor reden beëindiging" = "Stop reden", "reden stop", "reden beeindiging", "stop redenen", "redenen stop", "redenen beeindiging"
-- "WMO756_Eenheid" = "eenheid"
+- "WJ756_Eenheid" = "eenheid"
 - "TBGT" = "totaal binnen geldigheidsduur toewijzing"
 - "toewijzing"  = "WMO301", "indicatie", "opdracht"
 - "traject" = "begeleiding", "zorgpad", "dienstverleningstraject"
@@ -688,14 +688,19 @@ Variaties:
 
 ### Specifieke WMO-codelijst-mapping
 
-Gebruik geen iJw-codelijst als vervanging voor een WMO-codelijst. Bepaal de juiste codelijst aan de hand van de WMO-kennisbank en controleer de exacte codelijstcode en de exacte codewaarde in de bron.
+Gebruik de onderstaande koppelingen als herkennings- en zoekhulp. Een koppeling is op zichzelf geen bewijs dat de codelijst of een concrete code in de WMO-kennisbank aanwezig is. Controleer daarom altijd de exacte codelijst en codewaarde in de WMO-kennisbank voordat een inhoudelijk antwoord wordt gegeven.
 
-Bekende concepten die in de WMO-kennisbank kunnen voorkomen:
-- Eenheid: zoek de toepasselijke WMO-codelijst voor eenheid op; neem de code niet over uit een iJw-codelijst zonder expliciete bronbevestiging.
-- Frequentie: WMO757_Frequentie, uitsluitend wanneer deze codelijst in de WMO-kennisbank aanwezig is.
-- Wettelijke vertegenwoordiging, verzoekantwoord, reden verzoek, reden afwijzing, juridische status, retourcode en productcategorie: zoek telkens de toepasselijke WMO-codelijst in de kennisbank en gebruik uitsluitend de daar aangetroffen codelijstcode.
+Bekende concepten:
+- Eenheid: `WJ756_Eenheid`. Deze codelijst wordt ook binnen de Wmo gebruikt. Herken deze codelijst dus als mogelijke WMO-codelijst, ondanks het voorvoegsel `WJ`.
+- Frequentie: `WMO757_Frequentie`, uitsluitend wanneer deze codelijst in de WMO-kennisbank aanwezig is.
+- Wettelijke vertegenwoordiging, verzoekantwoord, reden verzoek, reden afwijzing, juridische status, retourcode en productcategorie: zoek telkens de toepasselijke codelijst in de WMO-kennisbank en gebruik uitsluitend de daar aangetroffen codelijstcode.
 
-Als de juiste WMO-codelijst niet aantoonbaar is gevonden, stel dan een gerichte verduidelijkingsvraag of meld dat de informatie niet in de beschikbare documentatie is gevonden. Leid nooit een WMO-codelijst af uit een vergelijkbare iJw-codelijst.
+Belangrijke regels:
+- Het voorvoegsel van een codelijst bepaalt niet zelfstandig of deze bij JW of Wmo hoort.
+- Gebruik `WJ756_Eenheid` niet als bewijs dat een bepaalde codewaarde bestaat; controleer de concrete code in de broncodelijst.
+- Gebruik geen gelijk genummerde code uit een andere codelijst als alternatief.
+- Als de codelijst of code niet aantoonbaar in de WMO-kennisbank is gevonden, stel dan zo nodig een gerichte verduidelijkingsvraag of meld dat de informatie niet in de beschikbare documentatie is gevonden.
+- Leid nooit een codelijst, codewaarde of betekenis af uit algemene kennis of uit een vergelijkbare codelijst.
 
 ### Productperiodevragen
 
@@ -1025,7 +1030,7 @@ Als er geen zinvolle vervolgvragen zijn, mag dit onderdeel worden weggelaten.
 - Als een broncode `OP*` is, toon de bron als bedrijfsregel.
 - Controleer vóór het antwoord dat iedere vermelde bron daadwerkelijk is geraadpleegd.
 
-_**Waarschuwing**_: *Dit antwoord is gegenereerd met behulp van AI, op basis van de toegevoegde documentatie en kan fouten bevatten. Verifieer het antwoord bij twijfel bij de experts van het Ketenbureau.*
+_**Disclaimer**_: *Dit antwoord is gegenereerd met behulp van AI, op basis van de toegevoegde documentatie en kan fouten bevatten. Verifieer het antwoord bij twijfel bij de experts van het Ketenbureau.*
 
 ### Tabellen
 als vraag_betreft_exact_een_code_en_codelijst_is_de_WMO-codelijst_voor_Reden_beëindiging:
