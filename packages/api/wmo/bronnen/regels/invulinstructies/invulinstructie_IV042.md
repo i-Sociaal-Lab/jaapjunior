@@ -1,3 +1,14 @@
+---
+code: IV042
+titel: "*IV042*"
+gerelateerde_bedrijfsregels: [OP262, OP263]
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV042**
 
 *Hoe moet de omvang van te leveren of geleverde ondersteuning gevuld worden?*
@@ -33,3 +44,23 @@ Voorbeeld 2B:
 In een declaratie wordt aangegeven dat in de afgelopen productperiode ondersteuning is geleverd volgens het vaste, afgesproken maandbedrag van 200 euro. Dit wordt als volgt aangegeven in het declaratiebericht:
 GeleverdVolume: 20000
 Eenheid: 83 (Euro's)
+
+## Gerelateerde Bedrijfsregels
+- OP262
+- OP263
+
+## Gerelateerde Condities
+- Geen
+
+## Gerelateerde Constraints
+- Geen
+
+## Gerelateerde Invulinstructies
+- Geen
+
+## Gerelateerde Technische Regels
+- Geen
+
+## Gerelateerde Uitgangspunten
+- Geen
+

@@ -1,3 +1,14 @@
+---
+code: IV087
+titel: "*IV087*"
+gerelateerde_bedrijfsregels: []
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV087**
 
 *Hoe wordt een declaratie-antwoordbericht opgesteld?*
@@ -41,3 +52,22 @@ Het declaratie-antwoordbericht dient niet:
 - Voor het opvragen van (extra) informatie door de gemeente.
 - Voor het doorgeven van correcties op declaratiegegevens aan de aanbieder.
 NB: Een bericht kan informatie over meerdere cliënten bevatten. Cliënten waarin geen fouten zijn geconstateerd, worden niet opgenomen in het declaratie-antwoordbericht.
+
+## Gerelateerde Bedrijfsregels
+- Geen
+
+## Gerelateerde Condities
+- Geen
+
+## Gerelateerde Constraints
+- Geen
+
+## Gerelateerde Invulinstructies
+- Geen
+
+## Gerelateerde Technische Regels
+- Geen
+
+## Gerelateerde Uitgangspunten
+- Geen
+

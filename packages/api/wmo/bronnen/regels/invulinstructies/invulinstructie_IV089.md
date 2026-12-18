@@ -1,3 +1,14 @@
+---
+code: IV089
+titel: "*IV089*"
+gerelateerde_bedrijfsregels: [OP280]
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV089**
 
 *Hoe moet ProductPeriode gevuld worden?*
@@ -41,3 +52,22 @@ Afspraak is dat op het eind van het traject de declaratie mag worden ingediend.
 Cliënt ontvangt outputgerichte hulp vanaf het begin tot het eind van toegewezen periode (08-04-2025 t/m 17-06-2025). Pas op 17-06-2025 kan het resultaat van de outputgerichte hulp worden vastgesteld. In de maanden April en Mei wordt er geen declaratie ingediend voor deze cliënt. Er volgt in de maand juni 1 Prestatie met de volgende ProductPeriode:
 
 - Juni: 01-06-2025 t/m 17-06-2025
+
+## Gerelateerde Bedrijfsregels
+- OP280
+
+## Gerelateerde Condities
+- Geen
+
+## Gerelateerde Constraints
+- Geen
+
+## Gerelateerde Invulinstructies
+- Geen
+
+## Gerelateerde Technische Regels
+- Geen
+
+## Gerelateerde Uitgangspunten
+- Geen
+

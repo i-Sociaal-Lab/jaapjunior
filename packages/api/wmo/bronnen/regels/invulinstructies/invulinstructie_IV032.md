@@ -1,3 +1,14 @@
+---
+code: IV032
+titel: "*IV032*"
+gerelateerde_bedrijfsregels: [OP065, OP286]
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV032**
 
 *Welke retourcode moet gevuld worden in het retourbericht?*
@@ -29,3 +40,23 @@ Het bericht wordt gecontroleerd op alle technische regels waarvoor informatie no
 - Bilaterale afspraken tussen ketenpartijen, zoals contractafspraken die opgenomen zijn in een regel binnen de iStandaarden.
 
 Deze regels hebben een eigen retourcode die gevuld wordt in het retourbericht bij de berichtklasse waarin de fout geconstateerd is. Indien een fout geconstateerd is, leidt dit tot volledige afkeur van het bericht.
+
+## Gerelateerde Bedrijfsregels
+- OP065
+- OP286
+
+## Gerelateerde Condities
+- Geen
+
+## Gerelateerde Constraints
+- Geen
+
+## Gerelateerde Invulinstructies
+- Geen
+
+## Gerelateerde Technische Regels
+- Geen
+
+## Gerelateerde Uitgangspunten
+- Geen
+

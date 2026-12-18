@@ -1,3 +1,14 @@
+---
+code: IV028
+titel: "*IV028*"
+gerelateerde_bedrijfsregels: [OP065, OP090]
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV028**
 
 *Hoe wordt een retourbericht opgesteld?*
@@ -35,3 +46,23 @@ In het retourbericht worden in deze situatie de volgende retourcodes gevuld:
 - Header: Retourcode 0200 (Geen opmerkingen over deze berichtklasse)
 - Cliënt: Retourcode 0200 (Geen opmerkingen over deze berichtklasse)
 - StartProduct: Retourcode 9063 (Het bericht kan niet verwerkt worden omdat geen eerder bericht ontvangen is)
+
+## Gerelateerde Bedrijfsregels
+- OP065
+- OP090
+
+## Gerelateerde Condities
+- Geen
+
+## Gerelateerde Constraints
+- Geen
+
+## Gerelateerde Invulinstructies
+- Geen
+
+## Gerelateerde Technische Regels
+- Geen
+
+## Gerelateerde Uitgangspunten
+- Geen
+

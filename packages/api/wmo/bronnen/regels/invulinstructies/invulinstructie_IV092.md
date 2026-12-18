@@ -1,3 +1,14 @@
+---
+code: IV092
+titel: "*IV092*"
+gerelateerde_bedrijfsregels: []
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV092**
 
 *Hoe moet een Verzoek om Wijziging (VOW bericht) gevuld worden?*
@@ -80,3 +91,22 @@ VOW bericht bevat:
 - OngewijzigdProduct: ToewijzingNummer 910
 - TeWijzigenProduct: ToewijzingNummer 789, GewensteIngangsdatum 1 november 2025, 5 uur per week, einddatum 1 juli 2026
 - NieuwProduct: Product C1 GewensteIngangsdatum 1 januari 2026, 2 dagdelen per maand, einddatum 1 juli 2026
+
+## Gerelateerde Bedrijfsregels
+- Geen
+
+## Gerelateerde Condities
+- Geen
+
+## Gerelateerde Constraints
+- Geen
+
+## Gerelateerde Invulinstructies
+- Geen
+
+## Gerelateerde Technische Regels
+- Geen
+
+## Gerelateerde Uitgangspunten
+- Geen
+

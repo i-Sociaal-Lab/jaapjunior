@@ -1,3 +1,14 @@
+---
+code: IV090
+titel: "*IV090*"
+gerelateerde_bedrijfsregels: []
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV090**
 
 *Hoe moet het declaratiebericht gevuld worden indien achteraf gedeclareerd wordt?*
@@ -32,4 +43,21 @@ In juni blijkt dat (ononderbroken) geleverde ondersteuning aan een cliënt tusse
 - ProductPeriode Prestatie 2: 01-03-2025 t/m 31-03-2025
 - ProductPeriode Prestatie 3: 01-04-2025 t/m 30-04-2025
 
- 
+## Gerelateerde Bedrijfsregels
+- Geen
+
+## Gerelateerde Condities
+- Geen
+
+## Gerelateerde Constraints
+- Geen
+
+## Gerelateerde Invulinstructies
+- Geen
+
+## Gerelateerde Technische Regels
+- Geen
+
+## Gerelateerde Uitgangspunten
+- Geen
+

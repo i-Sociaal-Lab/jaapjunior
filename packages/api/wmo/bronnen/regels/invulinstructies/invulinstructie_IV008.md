@@ -1,3 +1,14 @@
+---
+code: IV008
+titel: "IV008"
+gerelateerde_bedrijfsregels: [OP033, OP289]
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: [TR326]
+gerelateerde_uitgangspunten: []
+---
+
 # IV008 
 
 Hoe moet worden omgegaan met correcties van de regieberichten?
@@ -13,3 +24,23 @@ Het te corrigeren berichtelement (ToewijzingNummer, Product, Begindatum) is onde
 Het te corrigeren berichtelement (ToewijzingIngangsdatum) is geen onderdeel van de logische sleutel: de correctie moet in een apart bericht worden doorgegeven. De gecorrigeerde en de originele berichtklasse hebben dezelfde logische sleutel. Binnen een (1) bericht wordt hierop afgekeurd omdat de software dit interpreteert als dat er twee keer dezelfde berichtklasse is opgenomen.
 Uiteraard moet worden voorkomen dat een nieuwe aanlevering eerder wordt verwerkt dan de correctie (verwijdering). Het is daarom te adviseren om waar mogelijk de correctie (verwijdering) en nieuwe aanlevering in hetzelfde bericht op te nemen.
 Zie ook: OP033, OP289, TR326
+
+## Gerelateerde Bedrijfsregels
+- OP033
+- OP289
+
+## Gerelateerde Condities
+- Geen
+
+## Gerelateerde Constraints
+- Geen
+
+## Gerelateerde Invulinstructies
+- Geen
+
+## Gerelateerde Technische Regels
+- TR326
+
+## Gerelateerde Uitgangspunten
+- Geen
+

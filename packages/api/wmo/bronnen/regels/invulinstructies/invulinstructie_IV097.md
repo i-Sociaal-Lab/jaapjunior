@@ -1,3 +1,14 @@
+---
+code: IV097
+titel: "*IV097*"
+gerelateerde_bedrijfsregels: []
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV097**
 
 *Hoe wordt ReferentieAanbieder gevuld in een ToegewezenProduct?*
@@ -29,3 +40,22 @@ Als de gemeente dit verzoek honoreert dan wordt een toewijzing gestuurd met beid
 
 - ToewijzingNummer 345001, Product A, Ingangsdatum 1 januari 2026, einddatum 31 december 2026, Referentieaanbieder 667788
 - ToewijzingNummer 345002, Product B, Ingangsdatum 1 januari 2026, einddatum 30 juni 2027, Referentieaanbieder 667788
+
+## Gerelateerde Bedrijfsregels
+- Geen
+
+## Gerelateerde Condities
+- Geen
+
+## Gerelateerde Constraints
+- Geen
+
+## Gerelateerde Invulinstructies
+- Geen
+
+## Gerelateerde Technische Regels
+- Geen
+
+## Gerelateerde Uitgangspunten
+- Geen
+

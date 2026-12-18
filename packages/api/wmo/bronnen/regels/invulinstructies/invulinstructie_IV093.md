@@ -1,3 +1,14 @@
+---
+code: IV093
+titel: "*IV093*"
+gerelateerde_bedrijfsregels: [OP257]
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV093**
 
 *Hoe wordt een Toewijzingbericht gevuld naar aanleiding van een verzoek om wijziging (VOW) bericht?*
@@ -135,3 +146,22 @@ Dan kan worden afgesproken dat de toewijzing wordt gestuurd zonder terugwerkende
 
 - Product X blijft ongewijzigd met einddatum 7 mei 2026
 - Product Y krijgt een toegewezen ingangsdatum 15 mei 2026
+
+## Gerelateerde Bedrijfsregels
+- OP257
+
+## Gerelateerde Condities
+- Geen
+
+## Gerelateerde Constraints
+- Geen
+
+## Gerelateerde Invulinstructies
+- Geen
+
+## Gerelateerde Technische Regels
+- Geen
+
+## Gerelateerde Uitgangspunten
+- Geen
+
