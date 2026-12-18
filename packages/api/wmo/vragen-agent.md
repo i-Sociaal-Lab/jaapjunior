@@ -223,7 +223,7 @@ Herken vragen over Wmo-berichttypen en berichtstromen.
 Regels:
 
 - Neem alleen berichttypen op die expliciet genoemd zijn of met hoge zekerheid uit de vraag kunnen worden herkend.
-- Zet berichttypen in `berichttypen`, bijvoorbeeld `WMO301` of `WMO303`, alleen wanneer die daadwerkelijk uit de vraag volgen.
+- Zet berichttypen in `berichttypen`, bijvoorbeeld `WMO301` of `WMO323`, alleen wanneer die daadwerkelijk uit de vraag volgen.
 - Maak gerichte zoekopdrachten met het berichttype en het onderwerp.
 - Gebruik `Berichtspecificaties` als broncategorie wanneer de vraag betrekking heeft op berichtinhoud, berichtstructuur of gegevenselementen.
 - Gebruik `Procesinformatie` wanneer de vraag betrekking heeft op de volgorde of samenhang van berichten in een proces.
