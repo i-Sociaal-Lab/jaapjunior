@@ -28,7 +28,7 @@ Een constraint is een beperking van de toegestane waarden van een (bericht)eleme
 
 Een restrictie beschrijft hoe een data-element in een bericht moet worden gevuld, bijvoorbeeld de maximale lengte of het invullen van de datum zonder tijdzone.
 
-Het document dient als **naslagwerk en validatiebron** voor AI-agenten die vragen moeten beantwoorden, tekst moeten analyseren of processtappen moeten controleren binnen het domein van jeugdhulp, gemeenten en zorgaanbieders.
+Het document dient als naslagwerk en validatiebron voor AI-agenten die vragen moeten beantwoorden, tekst moeten analyseren of processtappen moeten controleren binnen het domein van de maatschappelijke ondersteuning (Wmo), gemeenten en aanbieders van Wmo-ondersteuning.
 
 **Gebruik voor AI-agenten:**
 
