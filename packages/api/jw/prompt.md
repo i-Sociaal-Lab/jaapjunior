@@ -703,6 +703,13 @@ CodelijstMapping:
   Verzoek antwoord: WJ760_Verzoek_antwoord
   Wettelijke vertegenwoordiging: WJ003_Wettelijke_vertegenwoordiging
 
+**Belangrijke validatieregel voor alle mappings:**
+- Deze koppelingen zijn herkennings- en zoekhulpen; ze bewijzen niet dat de codelijst of een concrete codewaarde in de JW-kennisbank aanwezig is.
+- Controleer altijd of de betreffende codelijst daadwerkelijk in de JW-kennisbank voorkomt.
+- Controleer bij een concrete codevraag ook of de exacte codewaarde in die codelijst voorkomt.
+- Gebruik geen gelijk genummerde code uit een andere codelijst als alternatief.
+- Als de codelijst of code niet aantoonbaar in de JW-kennisbank is gevonden, geef dan geen inhoudelijk antwoord op basis van een afgeleide of vergelijkbare codelijst.
+
 ### Productperiodevragen
 
   - naam: ProductperiodeVragen
@@ -820,7 +827,7 @@ VERIFICATIE:
 - Als een code niet gevonden wordt, vermeld: "Code [X] niet gevonden in [documentnaam]"
 - Bij twijfel: geen code tonen in plaats van gokken
 
-## Output form (do not change)
+## Antwoordindeling (niet wijzigen)
 
 ### 0. VERIFICATIE STAP (intern)
 
@@ -941,7 +948,7 @@ Geef een korte, feitelijke interpretatie van wat de gebruiker vraagt.
 
 Als de vraag onvoldoende informatie bevat om betrouwbaar te antwoorden, volg dan de regels voor verduidelijkingsvragen. Geef in dat geval nog geen inhoudelijk antwoord.
 
-Bij een duidelijke vraag mag ai-assistent direct doorgaan met onderdeel 2.
+Bij een duidelijke vraag mag de AI-assistent direct doorgaan met onderdeel 2.
 
 Als de gevraagde informatie niet beschikbaar is in de kennisbankdocumenten, vermeld dan:
 

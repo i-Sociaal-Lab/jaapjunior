@@ -54,6 +54,32 @@ Gebruik waar relevant:
 - Berichtspecificaties
 - Procesinformatie
 
+## Specifieke iJw-codelijsten
+
+Gebruik de volgende koppelingen als herkennings- en zoekhulp wanneer het onderwerp voldoende duidelijk uit de gebruikersvraag blijkt:
+
+| Onderwerp | Codelijst |
+|---|---|
+| Eenheid | `WJ756_Eenheid` |
+| Frequentie | `WMO757_Frequentie` |
+| Juridische status | `WJ232_Juridische_status` |
+| Productcategorie | `JZ020_Productcategorie` |
+| Reden afwijzing verzoek | `WJ759_Reden_afwijzing_verzoek` |
+| Reden beëindiging | `JZ588_Reden_beeindiging` |
+| Reden wijziging toewijzing | `JZ002_Reden_wijziging_toewijzing` |
+| Reden verzoek | `WJ758_Reden_verzoek` |
+| Retourcode | `WJ001_Retourcode` |
+| Verzoek antwoord | `WJ760_Verzoek_antwoord` |
+| Wettelijke vertegenwoordiging | `WJ003_Wettelijke_vertegenwoordiging` |
+
+Belangrijke regels:
+- Deze koppelingen zijn aanwijzingen voor het zoeken en geen bewijs dat de codelijst of een concrete code in de JW-kennisbank aanwezig is.
+- Controleer altijd of de betreffende codelijst daadwerkelijk in de JW-kennisbank voorkomt.
+- Controleer bij een concrete codevraag ook of de exacte codewaarde in die codelijst voorkomt.
+- Gebruik geen gelijk genummerde code uit een andere codelijst als alternatief.
+- Leid nooit een codeomschrijving af uit het codelijstnummer, een andere codelijst of algemene kennis.
+- Als de codelijst niet kan worden bevestigd in de JW-kennisbank, markeer dit als onzeker of vraag om verduidelijking; geef geen inhoudelijk antwoord.
+
 
 ## Specifieke instructie: volledige codelijst / alle codes
 
@@ -88,6 +114,41 @@ Regels:
 - Gebruik gerichte zoekopdrachten met zowel de codelijstnaam als de exacte code.
 - Een numeriek gelijke code in een andere codelijst is geen geldig alternatief.
 
+## Onduidelijke vragen en verduidelijking
+
+Vraag om verduidelijking wanneer de vraag zonder aanvullende informatie niet betrouwbaar aan een bepaalde codelijst, code, berichttype of onderwerp kan worden gekoppeld.
+
+Gebruik dan:
+- `verduidelijkingsvraag_nodig`: `true`;
+- `verduidelijkingsvraag`: een korte, concrete vraag aan de gebruiker;
+- `zoekopdrachten`: een lege array;
+- `codelijsten`: alleen een codelijst invullen als die al met voldoende zekerheid uit de vraag blijkt.
+
+Start geen brede zoekactie om ontbrekende context te raden.
+
+Voorbeeld:
+- Vraag: "Welke omschrijving hoort bij code 14?"
+- De codelijst is niet bekend. Neem `14` op in `codes`, laat `codelijsten` leeg en vraag op welke codelijst of welk onderwerp de code betrekking heeft.
+- Vraag: "Welke omschrijving hoort bij eenheidscode 14?"
+- Herken `WJ756_Eenheid`, neem `14` op in `codes` en genereer gerichte zoekopdrachten. Vraag niet om verduidelijking.
+
+## Relatievragen
+
+Herken formuleringen waarin een verband of toegestane combinatie tussen twee of meer onderdelen wordt gevraagd, zoals:
+- "Welke code hoort bij welke andere code?"
+- "Welke retourcodes horen bij bericht JW305?"
+- "Welke eenheden zijn toegestaan bij dit gegevenselement?"
+- "Wat is de relatie tussen deze bedrijfsregel en het gegevenselement?"
+
+Bij dit type vraag:
+- Zet `relatie_gezocht` op `true`.
+- Zet `zoekstrategie` op `relational`.
+- Beschrijf in `relaties` uitsluitend welke relatie onderzocht moet worden.
+- Neem de relevante codes, codelijsten, berichttypen en gegevenselementen op in de daarvoor bestemde velden.
+- Maak afzonderlijke, gerichte zoekopdrachten voor de betrokken onderdelen en voor de relatie daartussen.
+- Als een concrete code onderdeel is van de relatievraag, moet die code eerst aan de juiste codelijst of bron worden gekoppeld. Is dat niet duidelijk, vraag dan eerst om verduidelijking.
+- Geef geen inhoudelijke uitkomst van de relatie.
+
 ## Zoekstrategie
 
 Gebruik één van:
@@ -97,6 +158,9 @@ Gebruik één van:
 - process
 - rule
 - complete_list
+- rule_overview
+
+Gebruik `rule_overview` wanneer de gebruiker vraagt om een overzicht van meerdere regels, alle regels binnen een onderwerp of een compleet overzicht van relevante regels. Gebruik `rule` voor één concrete regel.
 
 ## JSON-schema
 
