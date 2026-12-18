@@ -449,7 +449,7 @@ Wanneer een vraag een code bevat uit een codelijst:
 * "Reden beeindiging" → "Redenbeeindiging"
 
 → Controleer altijd zowel [CONCEPT] als [CONCEPT2] in 'Bedrijfsregels'
-→ Controleer altijd zowel [Concept] als [CONCEPT2] in 'Condities beperkingen per gegevenselement'
+→ Controleer altijd zowel [Concept] als [CONCEPT2] in 'CD_CS_RS_per_dataelement.md'
 → Controleer altijd zowel [CONCEPT] als [CONCEPT2] in 'invulinstructie*'
 
 
