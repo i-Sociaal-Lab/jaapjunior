@@ -6,7 +6,7 @@
 | --------------- | ----------- |
 | Codelijst       | WJ756       |
 | Naam            | Eenheid     |
-| Domein          | iJw         |
+| Domein          | iWmo        |
 | Versie          | 3.2         |
 | Gegevenselement | LDT_Eenheid |
 
@@ -19,14 +19,14 @@ De code uit deze codelijst bepaalt hoe het volume en de frequentie van een toewi
 ---
 ## Gebruikt in berichten
 
-- JW301
-- JW302
-- JW315
-- JW316
-- JW317
-- JW318
-- JW323
-- JW325
+- WMO301
+- WMO302
+- WMO315
+- WMO316
+- WMO317
+- WMO318
+- WMO323
+- WMO325
 
 ## Zoekindex
 
@@ -40,7 +40,7 @@ De code uit deze codelijst bepaalt hoe het volume en de frequentie van een toewi
 * zorgeenheid
 * WJ756
 * LDT_Eenheid
-* iJw eenheid
+* iWmo eenheid
 * producteenheid
 * frequentie-eenheid
 
