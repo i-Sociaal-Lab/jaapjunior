@@ -45,7 +45,7 @@ Constraints (CS-regels): https://informatiemodel.istandaarden.nl/informatiemodel
 
 ## Tabel condities, constraints, restricties per berichtelement
 
-| Bericht | Berichtklasse | Berichtelement/Datatype | CDT-element | CDT-element | Sleutelelement | Codelijst | Regelcode | Regel | Soortregel | Retourcode |
+| Bericht | Berichtklasse | Berichtelement/Datatype | CDT-element | CDT-element2 | Sleutelelement | Codelijst | Regelcode | Regel | Soortregel | Retourcode |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | WMO Retour | Header | IdentificatieRetour_IdentificatieBericht |  |  |  |  | RS017 | Maximale lengte 12 posities | Restrictie |  |
 | WMO Retour | Header | IdentificatieRetour_IdentificatieBericht |  |  |  |  | RS033 | Geen lege elementen in XML. | Restrictie |  |
