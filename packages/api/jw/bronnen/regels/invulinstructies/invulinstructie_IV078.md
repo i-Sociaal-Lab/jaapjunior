@@ -1,3 +1,12 @@
+---
+gerelateerde_bedrijfsregels: []
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV078**
 
 *Wat mag gedeclareerd worden wanneer een onvolledige periode is toegewezen?*
@@ -22,3 +31,26 @@ Toewijzing voor 15 uur per maand met ingangsdatum 14-10-2026 en einddatum 13-12-
 
 Voor de productperiode 14-10-2026 t/m 31-10-2026 mag maximaal 15 uur gedeclareerd worden, indien deze uren ook daadwerkelijk geleverd zijn. Ondanks dat de ingangsdatum 14-10-2026 is en er dus geen hele kalendermaand is toegewezen, mag (mits geleverd) de volledige 15 uur gedeclareerd worden.
 
+## Gerelateerde bedrijfsregels
+
+- Geen
+
+## Gerelateerde condities
+
+- Geen
+
+## Gerelateerde constraints
+
+- Geen
+
+## Gerelateerde invulinstructies
+
+- Geen
+
+## Gerelateerde technische regels
+
+- Geen
+
+## Gerelateerde uitgangspunten
+
+- Geen

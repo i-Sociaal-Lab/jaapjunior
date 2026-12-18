@@ -1,3 +1,12 @@
+---
+gerelateerde_bedrijfsregels: [OP262, OP263]
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV042**
 
 *Hoe moet de omvang van te leveren of geleverde ondersteuning gevuld worden?*
@@ -37,3 +46,29 @@ Eenheid: 16 (Dagdeel (4 uur))
 In een declaratie wordt aangegeven dat in de afgelopen productperiode ondersteuning is geleverd volgens het vaste, afgesproken maandbedrag van 200 euro. Dit wordt als volgt aangegeven in het declaratiebericht:
 GeleverdVolume: 20000
 Eenheid: 83 (Euro's)
+
+## Gerelateerde bedrijfsregels
+
+- OP262
+
+- OP263
+
+## Gerelateerde condities
+
+- Geen
+
+## Gerelateerde constraints
+
+- Geen
+
+## Gerelateerde invulinstructies
+
+- Geen
+
+## Gerelateerde technische regels
+
+- Geen
+
+## Gerelateerde uitgangspunten
+
+- Geen

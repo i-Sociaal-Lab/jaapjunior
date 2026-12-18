@@ -1,3 +1,12 @@
+---
+gerelateerde_bedrijfsregels: [OP033x1, OP275]
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV066**
 
 *Wanneer krijgt een toewijzing een nieuw ToewijzingNummer?*
@@ -13,3 +22,29 @@ Let op: wijzigen van een toewijzing is slechts beperkt toegestaan (Zie ook OP33x
 - het budget kan worden aangepast
 - de omvang kan worden aangepast indien de frequentie de waarde 6 (Totaal binnen geldigheidsduur toewijzing) heeft. 
 Indien de omvang bij andere frequenties dan Totaal binnen geldigheidsduur toewijzing gewijzigd wordt, betekent dat dat de bestaande toewijzing wordt ingetrokken en een nieuwe toewijzing wordt verzonden met als Ingangsdatum de datum waarop de gewijzigde omvang ingaat. Dit betreft dan een nieuwe initiele toekenning met een nieuw ToewijzingNummer.
+
+## Gerelateerde bedrijfsregels
+
+- OP033x1
+
+- OP275
+
+## Gerelateerde condities
+
+- Geen
+
+## Gerelateerde constraints
+
+- Geen
+
+## Gerelateerde invulinstructies
+
+- Geen
+
+## Gerelateerde technische regels
+
+- Geen
+
+## Gerelateerde uitgangspunten
+
+- Geen

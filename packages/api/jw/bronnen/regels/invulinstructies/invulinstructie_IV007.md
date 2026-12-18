@@ -1,3 +1,12 @@
+---
+gerelateerde_bedrijfsregels: [OP039]
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 ````markdown id="gk48qm"
 # IV007 - Hoe wordt de naam van een cliënt of relatie vastgelegd?
 
@@ -129,6 +138,30 @@ Naamgegevens van een cliënt of relatie worden gescheiden vastgelegd. De geslach
 * Voorletters worden zonder punten of spaties vastgelegd.
 * Voornamen worden gescheiden door spaties.
 * NaamGebruik bepaalt de volgorde van namen in correspondentie.
+
+## Gerelateerde bedrijfsregels
+
+- OP039
+
+## Gerelateerde condities
+
+- Geen
+
+## Gerelateerde constraints
+
+- Geen
+
+## Gerelateerde invulinstructies
+
+- Geen
+
+## Gerelateerde technische regels
+
+- Geen
+
+## Gerelateerde uitgangspunten
+
+- Geen
 
 ### Zoektermen
 

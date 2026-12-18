@@ -1,3 +1,12 @@
+---
+gerelateerde_bedrijfsregels: []
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV077**
 
 *Hoe moet het maximaal te declareren volume berekend worden over de productperiode bij gebruik van de frequentie per week in de toewijzing voor de eenheid minuut, uur, stuks?*
@@ -53,3 +62,27 @@ Het aantal zondagen in de productperiodes:
 Maximaal volume per productperiode: Het aantal zondagen vermenigvuldigd met het volume uit de toewijzing (evt. vermeerderd met een extra weekvolume):
 - Juli 2025,    3 zondagen : 3 x weekvolume (300 euro) = 900 euro
 - Augustus2025, 5 zondagen + 1 weekvolume: 6 x weekvolumes (300 euro) = 1800 euro
+
+## Gerelateerde bedrijfsregels
+
+- Geen
+
+## Gerelateerde condities
+
+- Geen
+
+## Gerelateerde constraints
+
+- Geen
+
+## Gerelateerde invulinstructies
+
+- Geen
+
+## Gerelateerde technische regels
+
+- Geen
+
+## Gerelateerde uitgangspunten
+
+- Geen

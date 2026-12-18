@@ -1,3 +1,12 @@
+---
+gerelateerde_bedrijfsregels: [OP279, OP280]
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV084**
 
 *Hoe moet de declaratie gevuld worden wanneer sprake is van elkaar opvolgende toewijzingen binnen 1 declaratieperiode?*
@@ -13,3 +22,29 @@ Er is ononderbroken zorg geleverd gedurende beide toegewezen periodes
 Er worden nu 2 Prestaties ingediend met de volgende ProductPeriodes:
 ProductPeriode Prestatie 1: 01-03-2026 t/m 09-03-2026
 ProductPeriode Prestatie 2: 23-03-2026 t/m 31-03-2026
+
+## Gerelateerde bedrijfsregels
+
+- OP279
+
+- OP280
+
+## Gerelateerde condities
+
+- Geen
+
+## Gerelateerde constraints
+
+- Geen
+
+## Gerelateerde invulinstructies
+
+- Geen
+
+## Gerelateerde technische regels
+
+- Geen
+
+## Gerelateerde uitgangspunten
+
+- Geen

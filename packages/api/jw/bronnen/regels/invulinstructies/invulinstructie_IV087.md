@@ -1,3 +1,12 @@
+---
+gerelateerde_bedrijfsregels: []
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV087**
 
 *Hoe wordt een declaratie-antwoordbericht opgesteld?*
@@ -43,3 +52,27 @@ Het declaratie-antwoordbericht dient niet:
 - Voor het doorgeven van correcties op declaratiegegevens aan de aanbieder.
 
 NB: Een bericht kan informatie over meerdere cliënten bevatten. Cliënten waarin geen fouten zijn geconstateerd, worden niet opgenomen in het declaratie-antwoordbericht.
+
+## Gerelateerde bedrijfsregels
+
+- Geen
+
+## Gerelateerde condities
+
+- Geen
+
+## Gerelateerde constraints
+
+- Geen
+
+## Gerelateerde invulinstructies
+
+- Geen
+
+## Gerelateerde technische regels
+
+- Geen
+
+## Gerelateerde uitgangspunten
+
+- Geen

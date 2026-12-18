@@ -1,3 +1,12 @@
+---
+gerelateerde_bedrijfsregels: [OP280]
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV089**
 
 *Hoe moet ProductPeriode gevuld worden?*
@@ -40,3 +49,27 @@ Cliënt ontvangt outputgerichte hulp vanaf het begin tot het eind van toegewezen
 In de maanden April en Mei wordt er geen declaratie ingediend voor deze cliënt. Er volgt in de maand juni 1 Prestatie met de volgende ProductPeriode:
 
 - Juni: 01-06-2026 t/m 17-06-2026
+
+## Gerelateerde bedrijfsregels
+
+- OP280
+
+## Gerelateerde condities
+
+- Geen
+
+## Gerelateerde constraints
+
+- Geen
+
+## Gerelateerde invulinstructies
+
+- Geen
+
+## Gerelateerde technische regels
+
+- Geen
+
+## Gerelateerde uitgangspunten
+
+- Geen

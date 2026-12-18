@@ -1,3 +1,12 @@
+---
+gerelateerde_bedrijfsregels: []
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV086**
 
 *Hoe moet worden omgegaan met debet en credit prestaties in een declaratiebericht?*
@@ -11,3 +20,27 @@ Als de 1e debet en credit prestatie op 1 moment bekend zijn, dan horen die tegen
 Totaal declaratiebedrag
 
 Het totale declaratiebedrag van alle debet en credit prestaties in het declaratiebericht wordt ingevuld in TotaalIngediendBedrag in de header van het bericht. Hierbij worden debetbedragen opgeteld en creditbedragen afgetrokken.
+
+## Gerelateerde bedrijfsregels
+
+- Geen
+
+## Gerelateerde condities
+
+- Geen
+
+## Gerelateerde constraints
+
+- Geen
+
+## Gerelateerde invulinstructies
+
+- Geen
+
+## Gerelateerde technische regels
+
+- Geen
+
+## Gerelateerde uitgangspunten
+
+- Geen

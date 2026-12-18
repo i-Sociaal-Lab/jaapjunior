@@ -1,3 +1,12 @@
+---
+gerelateerde_bedrijfsregels: [OP280]
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 **IV090**
 
 *Hoe moet het declaratiebericht gevuld worden indien achteraf gedeclareerd wordt?*
@@ -32,4 +41,26 @@ In juni blijkt dat (ononderbroken) geleverde ondersteuning aan een cliënt tusse
 - ProductPeriode Prestatie 2: 01-03-2026 t/m 31-03-2026
 - ProductPeriode Prestatie 3: 01-04-2026 t/m 30-04-2026
 
- 
+## Gerelateerde bedrijfsregels
+
+- OP280
+
+## Gerelateerde condities
+
+- Geen
+
+## Gerelateerde constraints
+
+- Geen
+
+## Gerelateerde invulinstructies
+
+- Geen
+
+## Gerelateerde technische regels
+
+- Geen
+
+## Gerelateerde uitgangspunten
+
+- Geen

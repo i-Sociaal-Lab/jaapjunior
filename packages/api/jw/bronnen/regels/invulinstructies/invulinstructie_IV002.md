@@ -1,3 +1,12 @@
+---
+gerelateerde_bedrijfsregels: [OP039]
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 # IV002 - Hoe om te gaan met de adressering indien er sprake is van een organisatie?
 
 ## Metadata
@@ -57,6 +66,30 @@ Adresseringsgegevens van een organisatie of instelling mogen alleen worden gevul
 - Alleen vullen bij verblijf in een instelling.
 - Geldt voor cliënt én relatie cliënt.
 - Geen verblijf in instelling betekent: niet vullen.
+
+## Gerelateerde bedrijfsregels
+
+- OP039
+
+## Gerelateerde condities
+
+- Geen
+
+## Gerelateerde constraints
+
+- Geen
+
+## Gerelateerde invulinstructies
+
+- Geen
+
+## Gerelateerde technische regels
+
+- Geen
+
+## Gerelateerde uitgangspunten
+
+- Geen
 
 ### Zoektermen
 

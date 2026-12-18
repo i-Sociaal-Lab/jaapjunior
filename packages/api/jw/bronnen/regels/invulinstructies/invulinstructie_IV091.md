@@ -1,3 +1,12 @@
+---
+gerelateerde_bedrijfsregels: []
+gerelateerde_condities: []
+gerelateerde_constraints: []
+gerelateerde_invulinstructies: []
+gerelateerde_technische_regels: []
+gerelateerde_uitgangspunten: []
+---
+
 # IV091 - Hoe moet een creditprestatie gevuld worden in een declaratiebericht?
 
 ## Metadata
@@ -59,9 +68,29 @@ Een creditprestatie is **identiek** aan de oorspronkelijke debetprestatie, met u
 
 Een creditprestatie in een declaratiebericht moet vrijwel identiek zijn aan de oorspronkelijke debetprestatie. De creditprestatie krijgt een nieuw `ReferentieNummer`, verwijst via `VorigReferentieNummer` naar de oorspronkelijke prestatie en gebruikt `DebetCredit = C`. Crediteren mag pas nadat de oorspronkelijke prestatie is toegekend in een declaratie-antwoordbericht.
 
-### Gerelateerde regels / interpretaties
+## Gerelateerde bedrijfsregels
 
-- IV085
+- Geen
+
+## Gerelateerde condities
+
+- Geen
+
+## Gerelateerde constraints
+
+- Geen
+
+## Gerelateerde invulinstructies
+
+- Geen
+
+## Gerelateerde technische regels
+
+- Geen
+
+## Gerelateerde uitgangspunten
+
+- Geen
 
 ### Zoektermen
 
