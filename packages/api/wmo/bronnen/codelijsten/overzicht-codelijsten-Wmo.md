@@ -40,6 +40,8 @@ De bestandsnamen hieronder zijn gecontroleerd aan de hand van de bestanden die o
 | COD700 | Naamgebruik | Gecodeerde aanduiding van naamgebruik. | `COD700_Naamgebruik.md` |
 | COD747 | Communicatievorm | Gecodeerde aanduiding van de bijzondere communicatievorm. | `COD747_Communicatievorm.md` |
 | COD757 | Soort adres | Nadere typering van een adres. | `COD757_Soort_adres.md` |
+| Foutcodelijst VECOZO | Aanvullende foutcodelijst | Aanvullende foutinformatie volgens het opgenomen VECOZO-document. Raadpleeg het bronbestand voor de precieze inhoud. | `Foutcodelijst_Vecozo.md` |
+|20220105-indeling-categorien-hulpmiddelen-iWmo | hulpmiddelen | standaard hulpmiddelenlijst| 20220105-indeling-categorien-hulpmiddelen-iWmo.md |
 | WMO002 | Reden wijziging toewijzing | Reden waarom een Wmo-toewijzing wordt gewijzigd. | `WMO002_Reden_wijziging toewijzing.md` |
 | WMO020 | Productcategorie | Gecodeerde aanduiding van een productcategorie binnen de Wmo. | `WMO020_Productcategorie.md` |
 | WMO588 | Reden beëindiging | Reden voor beëindiging van Wmo-ondersteuning. | `WMO588_Reden_beeindiging.md` |
@@ -52,6 +54,7 @@ De bestandsnamen hieronder zijn gecontroleerd aan de hand van de bestanden die o
 | WJ759 | Reden afwijzing verzoek | Gecodeerde aanduiding voor de reden van afwijzing van een verzoek. | `WJ759_Reden_afwijzing_verzoek.md` |
 | WJ760 | Verzoek antwoord | Gecodeerde aanduiding voor het antwoord op een verzoek. | `WJ760_Verzoek antwoord.md` |
 | WMO757 | Frequentie | Frequentie van de te leveren of geleverde Wmo-ondersteuning. | `WMO757_Frequentie.md` |
+
 
 ---
 
