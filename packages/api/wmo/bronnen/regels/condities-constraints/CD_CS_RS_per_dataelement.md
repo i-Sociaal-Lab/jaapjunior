@@ -61,7 +61,6 @@ Constraints (CS-regels): https://informatiemodel.istandaarden.nl/informatiemodel
 | WMO301 | Client | Geboortedatum_Geboortedatum | DatumGebruik |  |  |  | CS139 | Voor Geboortedatum geldt dat DatumGebruik en Datum met elkaar in overeenstemming moeten zijn. | Constraint | 0001 |
 | WMO301 | Client | Geboortedatum_Geboortedatum | DatumGebruik_DatumGebruik |  |  | COD170 | RS008 | Maximale lengte 1 positie | Restrictie |  |
 | WMO301 | Client | Geslacht_Geslacht |  |  |  | COD046 | RS008 | Maximale lengte 1 positie | Restrictie |  |
-| WMO301 | Client | Naam |  |  |  |  | CS318 | NaamGebruik 6 (Niet-natuurlijk persoon) niet vullen. | Constraint | 0001 |
 | WMO301 | Client | Naam_VolledigeNaam | Geslachtsnaam_Achternaam | Achternaam_Naam |  |  | RS028 | Maximale lengte 200 posities | Restrictie |  |
 | WMO301 | Client | Naam_VolledigeNaam | Geslachtsnaam_Achternaam | Achternaam_Naam |  |  | RS033 | Geen lege elementen in XML. | Restrictie |  |
 | WMO301 | Client | Naam_VolledigeNaam | Geslachtsnaam_Achternaam | Voorvoegsel_Voorvoegsel |  |  | RS016 | Maximale lengte 10 posities | Restrictie |  |
@@ -74,7 +73,7 @@ Constraints (CS-regels): https://informatiemodel.istandaarden.nl/informatiemodel
 | WMO301 | Client | Naam_VolledigeNaam | Voornamen_Naam |  |  |  | RS033 | Geen lege elementen in XML. | Restrictie |  |
 | WMO301 | Client | Naam_VolledigeNaam | Voorletters_Voorletters |  |  |  | RS013 | Maximale lengte 6 posities | Restrictie |  |
 | WMO301 | Client | Naam_VolledigeNaam | Voorletters_Voorletters |  |  |  | RS045 | Aaneengesloten vullen (zonder punten of spaties). | Restrictie |  |
-| WMO301 | Client | Naam_VolledigeNaam | NaamGebruik |  |  |  | CS050 | Als Partnernaam gevuld is, dan NaamGebruik vullen met waarde 1, 2, 3 of 4. Anders waarde 1 of 6 vullen. | Constraint | 0001 |
+| WMO301 | Client | Naam_VolledigeNaam | NaamGebruik |  |  |  | CS050 | Als Partnernaam gevuld is, dan NaamGebruik vullen met waarde 1, 2, 3 of 4. Anders waarde 1 vullen. | Constraint | 0001 |
 | WMO301 | Client | Naam_VolledigeNaam | NaamGebruik_NaamGebruik |  |  | COD700 | RS008 | Maximale lengte 1 positie | Restrictie |  |
 | WMO301 | Client | Communicatie_Communicatie | Vorm_Communicatievorm |  |  | COD747 | RS008 | Maximale lengte 1 positie | Restrictie |  |
 | WMO301 | Client | Communicatie_Communicatie | Taal |  |  |  | CD007 | Als Communicatie / Vorm de waarde 1 (tolk taal) heeft, dan verplicht vullen, anders leeglaten. | Conditie | 0001 |
@@ -155,7 +154,7 @@ Constraints (CS-regels): https://informatiemodel.istandaarden.nl/informatiemodel
 | WMO301 | Relatie | Naam_VolledigeNaam | Voornamen_Naam |  |  |  | RS033 | Geen lege elementen in XML. | Restrictie |  |
 | WMO301 | Relatie | Naam_VolledigeNaam | Voorletters_Voorletters |  |  |  | RS013 | Maximale lengte 6 posities | Restrictie |  |
 | WMO301 | Relatie | Naam_VolledigeNaam | Voorletters_Voorletters |  |  |  | RS045 | Aaneengesloten vullen (zonder punten of spaties). | Restrictie |  |
-| WMO301 | Relatie | Naam_VolledigeNaam | NaamGebruik |  |  |  | CS050 | Als Partnernaam gevuld is, dan NaamGebruik vullen met waarde 1, 2, 3 of 4. Anders waarde 1 of 6 vullen. | Constraint | 0001 |
+| WMO301 | Relatie | Naam_VolledigeNaam | NaamGebruik |  |  |  | CS050 | Als Partnernaam gevuld is, dan NaamGebruik vullen met waarde 1, 2, 3 of 4. Anders waarde 1 vullen. | Constraint | 0001 |
 | WMO301 | Relatie | Naam_VolledigeNaam | NaamGebruik_NaamGebruik |  |  | COD700 | RS008 | Maximale lengte 1 positie | Restrictie |  |
 | WMO301 | ToegewezenProduct | ToewijzingNummer_Nummer |  |  | ja |  | RS001 | Minimale waarde 0 | Restrictie |  |
 | WMO301 | ToegewezenProduct | ToewijzingNummer_Nummer |  |  | ja |  | RS006 | Maximale waarde 999999999 (9*9) | Restrictie |  |
