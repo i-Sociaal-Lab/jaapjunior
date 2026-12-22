@@ -28,7 +28,8 @@ De bestandsnamen hieronder zijn gecontroleerd aan de hand van de bestanden die o
 | Code | Naam | Beschrijving | Bestand |
 |---|---|---|---|
 | Fo01 | Foutcodelijst | Foutcodes die kunnen optreden binnen het berichtenverkeer. Raadpleeg de bron voor de precieze reikwijdte en betekenis. | `Fo01_Foutcodelijst.md` |
-| COD002VEKTIS | Berichtcode | Berichtcode volgens de Vektis-standaard. | `COD002VEKTIS_Berichtcode` |
+| CBS_Gemeentecodes | Gemeentecodes | Gemeentecodes volgens de opgenomen CBS-codelijst. | `CBS_Gemeentecodes.md` |
+| COD002VEKTIS | Berichtcode | Berichtcode volgens de Vektis-standaard. | `COD002VEKTIS_Berichtcode.md` |
 | COD032 | Land | Identificatie van een land of gebiedsdeel. | `COD032_Land.json` |
 | COD043 | Indicatie debet/credit | Gecodeerde aanduiding voor debet of credit. | `COD043_Indicatie_debet_credit.md` |
 | COD046 | Geslacht | Gecodeerde aanduiding van geslacht. | `COD046_Geslacht.md` |
