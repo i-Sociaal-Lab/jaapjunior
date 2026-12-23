@@ -65,6 +65,7 @@ De zorg wordt uitgedrukt in minuten.
 * tijdseenheid minuut
 * eenheid minuut
 * code 01
+* code 1
 
 ## Voorbeeld
 
@@ -91,6 +92,7 @@ De zorg wordt uitgedrukt in uren.
 * tijdseenheid uur
 * eenheid uur
 * code 04
+* code 4
 
 ## Voorbeeld
 
