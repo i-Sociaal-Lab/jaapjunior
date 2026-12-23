@@ -59,6 +59,7 @@ De zorg wordt uitgedrukt in minuten.
 ## Zoektermen
 
 * 01
+* 1
 * minuut
 * minuten
 * tijdseenheid minuut
@@ -84,6 +85,7 @@ De zorg wordt uitgedrukt in uren.
 ## Zoektermen
 
 * 04
+* 4
 * uur
 * uren
 * tijdseenheid uur
