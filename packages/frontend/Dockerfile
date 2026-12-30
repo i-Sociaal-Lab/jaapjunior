@@ -1,5 +1,5 @@
 # Build stage
-FROM oven/bun:1.2.22-alpine AS builder
+FROM oven/bun:1.5.0-alpine AS builder
 
 WORKDIR /app
 

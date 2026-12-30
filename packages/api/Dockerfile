@@ -1,5 +1,5 @@
 # Build stage
-FROM oven/bun:1.2.22-alpine AS builder
+FROM oven/bun:1.5.0-alpine AS builder
 WORKDIR /app
 RUN apk add --no-cache python3 make g++
 COPY package.json bun.lock ./
@@ -9,7 +9,7 @@ WORKDIR /app/packages/api
 RUN bun run build
 
 # Production stage
-FROM oven/bun:1.2.22-alpine
+FROM oven/bun:1.5.0-alpine
 WORKDIR /app
 RUN apk add --no-cache curl wget
 RUN wget -q https://github.com/qdrant/qdrant/releases/download/v1.17.1/qdrant-x86_64-unknown-linux-musl.tar.gz \
