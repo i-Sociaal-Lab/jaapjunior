@@ -5,10 +5,10 @@ import { nextTick, ref, useTemplateRef, watch } from "vue";
 defineProps<{
 	placeholder: string;
 	sendButton: string;
-	feedbackButton: string;
 	loading: boolean;
 	disabled: boolean;
 	canSelectAgent: boolean;
+	availableAgents: Array<{ id: string; label: string }>;
 	autofocus?: boolean;
 }>();
 
@@ -37,11 +37,7 @@ const models = ref([
 ] satisfies SelectMenuItem[]);
 const selectedModel = defineModel<string>("selected-model");
 
-const agents = ref([
-	{ label: "JW", id: "jw" },
-	{ label: "WMO", id: "wmo" },
-] satisfies SelectMenuItem[]);
-const selectedAgent = defineModel<"jw" | "wmo">("selected-agent");
+const selectedAgent = defineModel<string>("selected-agent");
 
 const modes = ref([
 	{ label: "Modellen beoordelen", value: "rate" },
@@ -63,7 +59,6 @@ watch(
 
 const emit = defineEmits<{
 	submit: [];
-	feedback: [];
 }>();
 
 function focus() {
@@ -153,27 +148,18 @@ const resetItems = ref<DropdownMenuItem[]>([
 					:content="{ align: 'end' }"
 				/>
 				<URadioGroup
-					v-if="canSelectAgent"
+					v-if="canSelectAgent && availableAgents.length > 0"
 					v-model="selectedAgent"
 					value-key="id"
-					:items="agents"
+					:items="availableAgents"
 					class="text-end"
 					:search-input="false"
-                    orientation="horizontal"
+					orientation="horizontal"
 					variant="table"
-                    indicator="hidden"
-                    size="xs"
+					indicator="hidden"
+					size="xs"
 					:content="{ align: 'end' }"
 				/>
-				<UButton
-					@click="emit('feedback')"
-					class="rounded-full"
-					variant="outline"
-					icon="i-lucide-message-square"
-					size="sm"
-				>
-					{{ feedbackButton }}
-				</UButton>
 				<UButton @click="emit('submit')" class="rounded-full" :disabled>
 					{{ sendButton }}
 				</UButton>
