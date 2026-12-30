@@ -2,9 +2,13 @@
 # Raakt live niet aan. Uitleg: zie TESTOMGEVING.md
 #
 # Gebruik:  powershell -ExecutionPolicy Bypass -File .\deploy-test.ps1
+#
+# De API wordt altijd bijgewerkt. De frontend alleen als die is gewijzigd.
+# Toch allebei bijwerken: voeg -Alles toe.
 
 param(
-    [string]$Branch = "main"
+    [string]$Branch = "main",
+    [switch]$Alles
 )
 
 $Repo          = "i-Sociaal-Lab/jaapjunior"
@@ -29,6 +33,23 @@ function Get-RepoFile([string]$Sha, [string]$Path) {
     } catch {
         Stop-Script "Bestand '$Path' ontbreekt in branch '$Branch' of GitHub is niet bereikbaar."
     }
+}
+
+# Vingerafdruk van alles waar de frontend-image uit wordt gebouwd.
+function Get-FrontendFingerprint([string]$Commit) {
+    $base = "https://api.github.com/repos/$Repo"
+    $c = Invoke-RestMethod -UseBasicParsing -Uri "$base/commits/$Commit"
+    $root = (Invoke-RestMethod -UseBasicParsing -Uri "$base/git/trees/$($c.commit.tree.sha)").tree
+    $packages = (Invoke-RestMethod -UseBasicParsing -Uri "$base/git/trees/$(($root | Where-Object { $_.path -eq 'packages' }).sha)").tree
+    $apiTree = (Invoke-RestMethod -UseBasicParsing -Uri "$base/git/trees/$(($packages | Where-Object { $_.path -eq 'api' }).sha)").tree
+    $frontend = ($packages | Where-Object { $_.path -eq 'frontend' }).sha
+    if (-not $frontend) { throw "Map packages/frontend niet gevonden." }
+    $parts = @($frontend)
+    foreach ($f in @('package.json', 'bun.lock', '.dockerignore')) {
+        $parts += "$f=" + ($root | Where-Object { $_.path -eq $f }).sha
+    }
+    $parts += "api/package.json=" + ($apiTree | Where-Object { $_.path -eq 'package.json' }).sha
+    return ($parts -join ';')
 }
 
 # Beveiliging: dit script mag alleen testapps bijwerken.
@@ -75,27 +96,45 @@ if ("$backend" -notlike "*$ApiApp*") {
 $fqdn = az containerapp show -n $FrontendApp -g $ResourceGroup --query "properties.configuration.ingress.fqdn" -o tsv
 if ($LASTEXITCODE -ne 0 -or -not $fqdn) { Stop-Script "Kan het adres van '$FrontendApp' niet lezen." }
 
+# Is de frontend gewijzigd sinds de versie die nu op test staat?
+$buildFrontend = $true
+if (-not $Alles -and $oldFrontend -match "/jaapjunior-frontend:test-\d{8}-\d{6}-([0-9a-f]{7})$") {
+    try {
+        $buildFrontend = (Get-FrontendFingerprint $Matches[1]) -ne (Get-FrontendFingerprint $sha)
+    } catch {
+        Write-Host "    Kan de frontend niet vergelijken; die wordt voor de zekerheid ook bijgewerkt."
+    }
+}
+if ($buildFrontend) { Write-Host "    Bijwerken: API en frontend." }
+else { Write-Host "    Bijwerken: alleen de API. De frontend is niet gewijzigd." }
+
 $tag    = "test-" + (Get-Date -Format "yyyyMMdd-HHmmss") + "-$short"
 $source = "https://github.com/$Repo.git#$Branch"
 
-Write-Host "3/5 Images bouwen vanaf GitHub (duurt enkele minuten)..."
+Write-Host "3/5 Bouwen vanaf GitHub (duurt enkele minuten)..."
 az acr build --registry $Registry --image "jaapjunior-api:$tag" --file packages/api/Dockerfile --platform linux/amd64 --no-logs --output none $source
 if ($LASTEXITCODE -ne 0) { Stop-Script "Bouwen van de API is mislukt. De testomgeving is niet gewijzigd." }
-az acr build --registry $Registry --image "jaapjunior-frontend:$tag" --file packages/frontend/Dockerfile --build-arg VITE_TEST_ENV=true --platform linux/amd64 --no-logs --output none $source
-if ($LASTEXITCODE -ne 0) { Stop-Script "Bouwen van de frontend is mislukt. De testomgeving is niet gewijzigd." }
+if ($buildFrontend) {
+    az acr build --registry $Registry --image "jaapjunior-frontend:$tag" --file packages/frontend/Dockerfile --build-arg VITE_TEST_ENV=true --platform linux/amd64 --no-logs --output none $source
+    if ($LASTEXITCODE -ne 0) { Stop-Script "Bouwen van de frontend is mislukt. De testomgeving is niet gewijzigd." }
+}
 
 function Show-Rollback {
     Write-Host ""
     Write-Host "Terug naar de vorige versie:"
     Write-Host "  az containerapp update -n $ApiApp -g $ResourceGroup --image `"$oldApi`" --output none"
-    Write-Host "  az containerapp update -n $FrontendApp -g $ResourceGroup --image `"$oldFrontend`" --output none"
+    if ($buildFrontend) {
+        Write-Host "  az containerapp update -n $FrontendApp -g $ResourceGroup --image `"$oldFrontend`" --output none"
+    }
 }
 
 Write-Host "4/5 Testomgeving bijwerken..."
 az containerapp update -n $ApiApp -g $ResourceGroup --image "$Registry.azurecr.io/jaapjunior-api:$tag" --output none
 if ($LASTEXITCODE -ne 0) { Show-Rollback; Stop-Script "Bijwerken van de API is mislukt." }
-az containerapp update -n $FrontendApp -g $ResourceGroup --image "$Registry.azurecr.io/jaapjunior-frontend:$tag" --output none
-if ($LASTEXITCODE -ne 0) { Show-Rollback; Stop-Script "Bijwerken van de frontend is mislukt." }
+if ($buildFrontend) {
+    az containerapp update -n $FrontendApp -g $ResourceGroup --image "$Registry.azurecr.io/jaapjunior-frontend:$tag" --output none
+    if ($LASTEXITCODE -ne 0) { Show-Rollback; Stop-Script "Bijwerken van de frontend is mislukt." }
+}
 
 Write-Host "5/5 Testen of een gesprek gestart kan worden..."
 $ok = $false

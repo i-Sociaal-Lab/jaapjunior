@@ -31,7 +31,9 @@ az login
 powershell -ExecutionPolicy Bypass -File .\deploy-test.ps1
 ```
 
-Het script stopt als er een oude versie van belangrijke bestanden in `main` staat. Het werkt alleen `jaapjunior-test` en `jaapjunior-api-test` bij, niet live. Aan het eind toont het de opdrachten om terug te gaan naar de vorige versie.
+Het script werkt de API altijd bij, en de frontend alleen als die is gewijzigd. Wil je toch allebei bijwerken, voeg dan `-Alles` toe.
+
+Het script stopt als er een oude versie van belangrijke bestanden in `main` staat. Het raakt alleen `jaapjunior-test` en `jaapjunior-api-test` bij, niet live. Aan het eind toont het de opdrachten om terug te gaan naar de vorige versie.
 
 ## Een oude api.ts herstellen
 
