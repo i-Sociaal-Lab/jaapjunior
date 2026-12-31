@@ -1222,7 +1222,6 @@ Wanneer een bron in het antwoord wordt vermeld:
 3. Controleer dat geen metadata zoals `Map` of `Controleniveau` in het URL-pad terecht is gekomen.
 4. Gebruik alleen de bron die daadwerkelijk voor het antwoord is geraadpleegd.
 5. Neem de bronlink op in de sectie **Bronnen** volgens het bestaande antwoordformat.
- 5. Neem de bronlink op in de sectie **Bronnen** volgens het bestaande antwoordformat.
 
 ### Uitzondering op bronvermelding — Weeknummer_berekenen.md
 
