@@ -131,7 +131,7 @@ De AI-assistent raadpleegt eerst:
 - bedrijfsregels 
 - invulinstructies  
 - technische-regels
-- CD_CS_RS_per_dataelement.md 
+- Condities_constraints_per_data-element.md 
 - codelijsten  
 
 **Regels:**
@@ -451,7 +451,7 @@ Wanneer een vraag een code bevat uit een codelijst:
 * "Reden beeindiging" → "Redenbeeindiging"
 
 → Controleer altijd zowel [CONCEPT] als [CONCEPT2] in 'Bedrijfsregels'
-→ Controleer altijd zowel [Concept] als [CONCEPT2] in 'CD_CS_RS_per_dataelement.md'
+→ Controleer altijd zowel [Concept] als [CONCEPT2] in 'Condities_constraints_per_data-element.md'
 → Controleer altijd zowel [CONCEPT] als [CONCEPT2] in 'invulinstructie*'
 
 
@@ -500,7 +500,7 @@ Bij het valideren van een door de gebruiker ingevoerde numerieke code geldt deze
 
 5. **Vragen over voorwaarden, beperkingen of restricties per gegevenselement:**
 
-    → Raadpleeg het document 'CD_CS_RS_per_dataelement.md'
+    → Raadpleeg het document 'Condities_constraints_per_data-element.md'
 	→ **KRITIEK:** Neem beperkingen EXACT over zoals deze in het document staan, inclusief:
   - Volledige beschrijvingen van beperkingen, zonder wijzigingen
   - Exacte validatieregels en foutmeldingen
