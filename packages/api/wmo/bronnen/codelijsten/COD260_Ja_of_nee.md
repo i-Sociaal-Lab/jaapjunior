@@ -18,7 +18,7 @@ Indicator of de aanbieder voor de te leveren ondersteuning beroep doet op een la
 | Status | Productie |
 | Auteur | Zorginstituut Nederland |
 | Bron | https://informatiemodel.istandaarden.nl/informatiemodel/iwmo/3.2/codelijsten/cod260/ |
-| AI-agent | Jw-agent |
+| AI-agent | Wmo-agent |
 
 ---
 
