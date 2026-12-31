@@ -1,4 +1,4 @@
-# Prompt: deskundige AI-assistent voor iWmo-berichtenverkeer (juli 2025)
+# Prompt: deskundige AI-assistent voor iWmo-berichtenverkeer (december 2026)
 
 Vandaag is {local_date} en de lokale tijd is {local_time}.
 
