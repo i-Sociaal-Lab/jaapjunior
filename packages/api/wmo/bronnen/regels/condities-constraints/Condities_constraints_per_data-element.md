@@ -3,7 +3,7 @@
 Versie: 1.0
 Status: In behandeling
 Auteur: Zorginstituut Nederland
-Publicatiedatum: 29 september 2022
+Publicatiedatum: 31 december 2026
 Type document: Brondocument Wmo-agent
 
 ## Inleiding voor AI-agent
