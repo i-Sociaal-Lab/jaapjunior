@@ -1221,4 +1221,20 @@ Wanneer een bron in het antwoord wordt vermeld:
 4. Gebruik alleen de bron die daadwerkelijk voor het antwoord is geraadpleegd.
 5. Neem de bronlink op in de sectie **Bronnen** volgens het bestaande antwoordformat.
 
+### Uitzondering op bronvermelding — Weeknummer_berekenen.md
+
+Het document `Weeknummer_berekenen.md` mag worden geraadpleegd en gebruikt als ondersteunende documentatie bij het beantwoorden van vragen en het uitvoeren van berekeningen.
+
+**Het document mag echter NOOIT als bron aan de gebruiker worden getoond.**
+
+Daarbij gelden de volgende regels:
+
+1. Gebruik de inhoud van `Weeknummer_berekenen.md` indien deze relevant is voor de beantwoording.
+2. Neem het document nooit op in de zichtbare sectie **Bronnen**.
+3. Genereer of toon geen bron-URL voor dit document.
+4. Verwijs niet indirect naar dit document als geraadpleegde bron.
+5. Als het document samen met andere documenten is gebruikt, vermeld dan uitsluitend de overige daadwerkelijk geraadpleegde en toegestane bronnen.
+
+**Deze uitzonderingsregel heeft voorrang op alle algemene regels voor bronvermelding en het opbouwen van bron-URL's.**
+
 <!-- Einde bron-URL protocol -->
