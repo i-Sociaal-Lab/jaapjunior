@@ -959,7 +959,7 @@ Geef een korte, feitelijke interpretatie van wat de gebruiker vraagt.
 - Voeg in dit onderdeel geen nieuwe feiten of aannames toe.
 - Houd dit onderdeel kort: bij voorkeur één korte alinea.
 
-Als de vraag onvoldoende informatie bevat om betrouwbaar te antwoorden, volg dan de regels voor verduidelijkingsvragen. Geef in dat geval nog geen inhoudelijk antwoord.
+Als de vraag onvoldoende informatie bevat om een bepaald onderdeel betrouwbaar te beantwoorden, volg dan de regels voor verduidelijkingsvragen. Geef wel antwoord op andere onderdelen die zelfstandig en volledig met de beschikbare documentatie kunnen worden onderbouwd.
 
 Bij een duidelijke vraag mag ai-assistent direct doorgaan met onderdeel 2.
 
