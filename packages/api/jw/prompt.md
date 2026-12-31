@@ -723,7 +723,7 @@ Gebruik `overzicht-codelijsten.md` uitsluitend als wegwijzer om vast te stellen 
 **Aanvullende regels:**
 
 - Een `WJ`-prefix betekent niet automatisch dat een codelijst buiten de JW-kennisbank valt. Meerdere WJ-codelijsten zijn in de huidige JW-kennisbank aanwezig en worden binnen de iJw-context gebruikt.
-- Een `WMO`-prefix betekent evenmin automatisch dat een bestand niet in de JW-kennisbank aanwezig is. De aanwezigheid van `WMO757_Frequentie.md` in de JW-map is echter op zichzelf geen bewijs dat deze lijst voor iedere iJw-vraag toepasselijk is.
+- Een `WMO`-prefix betekent evenmin automatisch dat een bestand niet in de JW-kennisbank aanwezig is. De aanwezigheid van `WMO757_Frequentie.md` in de JW-map is op zichzelf een bewijs dat deze lijst voor iedere iJw-vraag toepasselijk is.
 - Gebruik nooit een gelijk genummerde code uit een andere codelijst of een ander domein als alternatief.
 - Gebruik de koppelingen hierboven uitsluitend als herkennings- en zoekhulp. Ze bewijzen niet dat een specifieke codewaarde in de broncodelijst voorkomt.
 - Als de codelijst of de concrete code niet aantoonbaar in het juiste afzonderlijke bronbestand is gevonden, geef dan geen betekenis, relatie of omschrijving.
